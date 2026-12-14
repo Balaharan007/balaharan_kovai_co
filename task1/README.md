@@ -7,10 +7,6 @@ Exploratory Data Analysis (EDA), data quality audit, missing-value treatment, an
 - **Analysis Period:** `2023-01-01` through `2026-11-30` (`34,320` hourly records across `1,430` calendar days).
 - **Strictly Descriptive Scope:** Covers data quality verification, DST-aware missing-value treatment, feature engineering, multi-level aggregations, temporal/sidewalk analysis, anomaly inspection, STL decomposition (`period=7`), and ACF analysis. Forecasting, train/test splitting, and ML models are excluded.
 
-## Data Source
-- **Dataset:** City of Seattle Open Data — *Fremont Bridge Combined Bicycle and Scooter Counter*
-- **Portal URL:** https://cos-data.seattle.gov/d/65db-xm6k
-- **Local Read-Only Path (relative to `task1/`):** `../original_dataset/Fremont_Bridge_-_Combined_Bicycle_and_Scooter_Counter_20261214.csv` (`124,139` original hourly rows spanning `2012-10-02 13:00:00` to `2026-11-30 23:00:00`).
 
 ## Folder Structure
 ```text
@@ -45,11 +41,6 @@ From inside `task1/` (uses `pathlib` relative paths to `../original_dataset/`):
 ```bash
 python -m nbconvert --to notebook --execute --inplace Task_1_EDA.ipynb
 ```
-
-## Missing-Value Treatment Summary
-- **Audit Results:** `0` absent hourly timestamps, `0` duplicate rows/timestamps, `0` invalid datetimes, `0` negative values, and `0` `Total != West_Sidewalk + East_Sidewalk` mismatches across all `34,305` complete records (`485` valid `0`-crossing overnight hours preserved).
-- **DST Placeholders (`4` rows):** `2023-03-12`, `2024-03-10`, `2025-03-09`, and `2026-03-08` at `02:00 AM` match `America/Los_Angeles` spring-forward transitions. Flagged `DST_Placeholder=True`, set to `0` for daily summation, and excluded from hourly averages.
-- **Genuine Missing (`11` rows):** Consecutive 11-hour gap on Tuesday `2023-04-18` (`00:00`–`10:00`). Imputed `West_Sidewalk` and `East_Sidewalk` separately via the median of the prior 4 weeks at the same weekday and hour (observed donors only, zero future leakage), then `Total = West_Sidewalk + East_Sidewalk`. Added `936.5` crossings (`0.02313%` of `4,049,727.5` total crossings) and left `0` unresolved missing values.
 
 ## Key Findings
 1. **Multi-Year Growth (Jan–Nov Comparable):** Average daily crossings increased every year from `2,588.5` (2023) to `2,656.7` (2024, `+2.63%`), `2,938.6` (2025, `+10.61%`), and `3,541.2` (2026, `+20.51%`), totaling **`+36.80%`** cumulative growth.
