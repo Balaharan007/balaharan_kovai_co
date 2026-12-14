@@ -48,7 +48,6 @@ kovai.co/
   - **Validation MAE:** **`511.66`** (`+31.13%` vs. Seasonal Naive `742.91`).
   - **Independent Test MAE:** **`977.48`** (`+22.32%` vs. Seasonal Naive `1,258.29`).
 - **7-Day Forecast (`2026-12-01`–`2026-12-07`):** **`12,228.0`** total predicted crossings (`1,746.9/day` avg), ranging from **`2,376`** (Tue Dec 1) to **`722`** (Sun Dec 6), avoiding Seasonal Naive's Thanksgiving-week echo (`10,772.0` total).
-- *(Note: Prophet `1.1.6` failed in the local Windows sandbox due to a `cmdstanpy` `[WinError 623]` DLL relocation error and is documented in [task2/README.md](task2/README.md).)*
 
 ## Quick Reproduction (Python 3.12)
 
