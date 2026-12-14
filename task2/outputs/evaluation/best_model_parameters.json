@@ -1,0 +1,49 @@
+{
+  "selected_model": "SARIMA(1, 1, 1)(1, 1, 1, 7)",
+  "library": "statsmodels.tsa.statespace.sarimax.SARIMAX",
+  "order": [
+    1,
+    1,
+    1
+  ],
+  "seasonal_order": [
+    1,
+    1,
+    1,
+    7
+  ],
+  "enforce_stationarity": false,
+  "enforce_invertibility": false,
+  "training_start": "2023-01-01",
+  "training_cutoff": "2026-11-30",
+  "training_days": 1430,
+  "converged": true,
+  "aic": 22252.22536328093,
+  "bic": 22278.492715194352,
+  "validation_metrics": {
+    "Model": "SARIMA(1, 1, 1)(1, 1, 1, 7)",
+    "Scored_Days": 56,
+    "MAE": 511.6612283854442,
+    "RMSE": 722.1123332898875,
+    "WAPE_pct": 13.36921197156829,
+    "MAPE_pct": 18.718283950549424,
+    "Bias": 227.35589558311344,
+    "Improvement_vs_Baseline_pct": 31.127493715393427,
+    "Train_Time_s": 129.79574869992211,
+    "Converged": true,
+    "Valid_For_Nov_And_Final": true
+  },
+  "test_metrics": {
+    "Model": "SARIMA(1, 1, 1)(1, 1, 1, 7)",
+    "Scored_Days": 28,
+    "MAE": 977.4811278452914,
+    "RMSE": 1294.2523482906527,
+    "WAPE_pct": 48.703593813915866,
+    "MAPE_pct": null,
+    "Bias": 518.80918674359,
+    "Improvement_vs_Baseline_pct": 22.316440793403263,
+    "Train_Time_s": 52.31678950006608,
+    "Converged": true
+  },
+  "model_artifact_relative_path": "models/best_model.pkl"
+}

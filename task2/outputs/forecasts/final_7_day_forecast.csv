@@ -1,0 +1,8 @@
+Date,Day_of_Week,Selected_Forecast_Raw,Selected_Forecast,Seasonal_Naive_Forecast,Difference_vs_Naive,Lower_95_CI,Upper_95_CI,Interval_Method
+2026-12-01,Tuesday,2376.0288129835258,2376,2417,-41,1140,3612,SARIMA Analytical Gaussian 95% Prediction Interval (clipped >= 0)
+2026-12-02,Wednesday,2367.066577326252,2367,1577,790,990,3744,SARIMA Analytical Gaussian 95% Prediction Interval (clipped >= 0)
+2026-12-03,Thursday,2319.432259244601,2319,765,1554,895,3743,SARIMA Analytical Gaussian 95% Prediction Interval (clipped >= 0)
+2026-12-04,Friday,1530.4233453479765,1530,1047,483,81,2979,SARIMA Analytical Gaussian 95% Prediction Interval (clipped >= 0)
+2026-12-05,Saturday,1044.2843067787112,1044,1987,-943,0,2512,SARIMA Analytical Gaussian 95% Prediction Interval (clipped >= 0)
+2026-12-06,Sunday,722.2828712000622,722,1202,-480,0,2206,SARIMA Analytical Gaussian 95% Prediction Interval (clipped >= 0)
+2026-12-07,Monday,1868.4397189987899,1868,1777,91,370,3367,SARIMA Analytical Gaussian 95% Prediction Interval (clipped >= 0)

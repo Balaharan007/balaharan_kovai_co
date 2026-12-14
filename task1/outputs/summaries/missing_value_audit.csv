@@ -1,0 +1,16 @@
+Date,Datetime,Original_Total,Original_West,Original_East,DST_Placeholder,Was_Missing,Gap_Run_Hours,Classification,Donors,Imputed_West,Imputed_East,Imputed_Total,Imputation_Method,Was_Imputed
+03/12/2023 02:00:00 AM,2023-03-12 02:00:00,,,,True,True,1,DST Spring-Forward Placeholder (02:00 AM),,0.0,0.0,0.0,DST Placeholder (0 for daily sum; excluded from hourly avg),False
+04/18/2023 12:00:00 AM,2023-04-18 00:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,1.0,1.5,2.5,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 01:00:00 AM,2023-04-18 01:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,1.5,1.0,2.5,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 02:00:00 AM,2023-04-18 02:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,0.0,0.5,0.5,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 03:00:00 AM,2023-04-18 03:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,0.0,0.0,0.0,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 04:00:00 AM,2023-04-18 04:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,5.5,2.0,7.5,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 05:00:00 AM,2023-04-18 05:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,14.5,8.5,23.0,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 06:00:00 AM,2023-04-18 06:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,44.0,31.0,75.0,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 07:00:00 AM,2023-04-18 07:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,127.0,93.0,220.0,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 08:00:00 AM,2023-04-18 08:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,203.5,132.0,335.5,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 09:00:00 AM,2023-04-18 09:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,118.5,59.0,177.5,Prior 4-Week Same Weekday-Hour Median,True
+04/18/2023 10:00:00 AM,2023-04-18 10:00:00,,,,False,True,11,Genuine Missing (11h gap on 2023-04-18),4.0,55.5,37.0,92.5,Prior 4-Week Same Weekday-Hour Median,True
+03/10/2024 02:00:00 AM,2024-03-10 02:00:00,,,,True,True,1,DST Spring-Forward Placeholder (02:00 AM),,0.0,0.0,0.0,DST Placeholder (0 for daily sum; excluded from hourly avg),False
+03/09/2025 02:00:00 AM,2025-03-09 02:00:00,,,,True,True,1,DST Spring-Forward Placeholder (02:00 AM),,0.0,0.0,0.0,DST Placeholder (0 for daily sum; excluded from hourly avg),False
+03/08/2026 02:00:00 AM,2026-03-08 02:00:00,,,,True,True,1,DST Spring-Forward Placeholder (02:00 AM),,0.0,0.0,0.0,DST Placeholder (0 for daily sum; excluded from hourly avg),False

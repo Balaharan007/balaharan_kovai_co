@@ -1,0 +1,12 @@
+Check,Count,Category,Pct_of_Filtered
+Filtered Hourly Records,34320,Volume,100.0
+Missing Hourly Timestamps (absent rows),0,Completeness,0.0
+Duplicate Rows / Timestamps,0,Uniqueness,0.0
+Invalid Datetimes / Negatives,0,Validity,0.0
+Missing Measurements - Total (NaN),15,Missingness,0.0437
+Missing Measurements - West_Sidewalk (NaN),15,Missingness,0.0437
+Missing Measurements - East_Sidewalk (NaN),15,Missingness,0.0437
+Verified DST Spring-Forward Placeholders (2 AM),4,DST,0.0117
+Genuine Missing Measurements (non-DST),11,Missingness,0.0321
+Valid Zero Crossings (Total == 0),485,Zeros,1.4132
+Total != West + East (complete records),0,Consistency,0.0
